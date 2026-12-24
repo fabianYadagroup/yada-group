@@ -25,20 +25,22 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 
 Before deploying, update these variables:
 
-### 1. Fyxer Booking Link
+### 1. Google Calendar booking
 
-In `app/page.tsx`, line 2:
+In `app/page.tsx`:
 
 ```tsx
-const fyxer = "https://YOUR-FYXER-BOOKING-LINK"; // ← Replace with your Fyxer URL
+const bookingUrl = "https://calendar.app.google/5tWWpVXwdMNmFtL16";
+const bookingEmbedUrl =
+  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2BhCrO3EAvdT2xJ7szI5b4cl8rdd_bmbk9kUXa9M7nqYv6bPSLTOff0XB_7fRzcj-JcfoZS-uK?gv=true";
 ```
 
 ### 2. Contact Email
 
-In `app/page.tsx`, line 3:
+In `app/page.tsx`:
 
 ```tsx
-const email = "dealflow@yadagroup.com"; // ← Update if needed
+const email = "fabian@yadagroup.ca"; // ← Update if needed
 ```
 
 ### 3. Google Analytics 4
@@ -183,7 +185,7 @@ yada-group/
 ## 📝 Notes
 
 - The site is configured for static export (`output: "export"` in `next.config.ts`)
-- All CTAs link to the Fyxer booking URL
+- Booking CTAs scroll to the on-page Google Calendar scheduler, with a direct booking link as a fallback
 - Smooth scrolling and sticky header are enabled
 - Fully responsive and mobile-optimized
 - SEO metadata and Open Graph tags included

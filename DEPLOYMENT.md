@@ -4,18 +4,20 @@
 
 Before deploying, make sure to update these three configuration values:
 
-### 1. Update Fyxer Booking Link
-**File:** `app/page.tsx` (line 2)
+### 1. Update Google Calendar booking links
+**File:** `app/page.tsx`
 
 ```tsx
-const fyxer = "https://YOUR-FYXER-BOOKING-LINK"; // ← Replace with your actual Fyxer URL
+const bookingUrl = "https://calendar.app.google/5tWWpVXwdMNmFtL16";
+const bookingEmbedUrl =
+  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2BhCrO3EAvdT2xJ7szI5b4cl8rdd_bmbk9kUXa9M7nqYv6bPSLTOff0XB_7fRzcj-JcfoZS-uK?gv=true";
 ```
 
 ### 2. Update Contact Email (if needed)
-**File:** `app/page.tsx` (line 3)
+**File:** `app/page.tsx`
 
 ```tsx
-const email = "dealflow@yadagroup.com"; // ← Update if using a different email
+const email = "fabian@yadagroup.ca"; // ← Update if using a different email
 ```
 
 ### 3. Add Google Analytics 4 ID
