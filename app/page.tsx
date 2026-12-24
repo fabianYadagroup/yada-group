@@ -1,8 +1,10 @@
 "use client";
 
 export default function Home() {
-  const fyxer = "https://app.fyxer.com/e/fabian25/30";
-  const email = "dealflow@yadagroup.com";
+  const email = "fabian@yadagroup.ca";
+  const bookingUrl = "https://calendar.app.google/5tWWpVXwdMNmFtL16";
+  const bookingEmbedUrl =
+    "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2BhCrO3EAvdT2xJ7szI5b4cl8rdd_bmbk9kUXa9M7nqYv6bPSLTOff0XB_7fRzcj-JcfoZS-uK?gv=true";
 
   return (
     <div className="min-h-screen w-full bg-zinc-950 text-zinc-100">
@@ -17,9 +19,10 @@ export default function Home() {
             <a href="#who" className="hover:text-white">Who we work with</a>
             <a href="#how" className="hover:text-white">Our approach</a>
             <a href="#why" className="hover:text-white">Why YADA</a>
+            <a href="#book" className="hover:text-white">Book a call</a>
           </nav>
           <div className="flex items-center gap-3">
-            <a href={fyxer} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-amber-500/90 hover:bg-amber-400 text-zinc-950 px-4 py-2 font-medium">Book a call</a>
+            <a href="#book" className="rounded-xl bg-amber-500/90 hover:bg-amber-400 text-zinc-950 px-4 py-2 font-medium">Book a call</a>
           </div>
         </div>
       </header>
@@ -35,7 +38,7 @@ export default function Home() {
             YADA GROUP isn't just advising others—we're scaling ourselves the same way we help others grow. Through strategic acquisitions, partnerships, and operational excellence, we acquire and build businesses that create lasting value and compounding growth.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <a href={fyxer} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold text-center">Book an intro</a>
+            <a href="#book" className="rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold text-center">Book an intro</a>
             <a href="#who" className="rounded-xl border border-zinc-800 hover:border-zinc-700 text-zinc-200 px-6 py-3 text-center">Who we work with</a>
           </div>
           <div className="mt-10 flex items-center gap-6 text-xs text-zinc-400">
@@ -63,7 +66,7 @@ export default function Home() {
             <div key={i} className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
               <h3 className="text-lg font-semibold">{c.title}</h3>
               <p className="mt-3 text-sm text-zinc-300">{c.body}</p>
-              <a href={fyxer} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block text-amber-400 hover:text-amber-300 text-sm font-medium">Book a call →</a>
+              <a href="#book" className="mt-6 inline-block text-amber-400 hover:text-amber-300 text-sm font-medium">Book a call →</a>
             </div>
           ))}
         </div>
@@ -93,7 +96,7 @@ export default function Home() {
             </li>
           ))}
         </ol>
-        <a href={fyxer} target="_blank" rel="noopener noreferrer" className="mt-8 inline-block rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold">Start a conversation</a>
+        <a href="#book" className="mt-8 inline-block rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold">Start a conversation</a>
       </section>
 
       {/* WHY YADA */}
@@ -118,13 +121,35 @@ export default function Home() {
         </div>
       </section>
 
+      {/* BOOK A CALL */}
+      <section id="book" className="mx-auto max-w-6xl px-4 py-16 border-t border-zinc-900 sm:px-6">
+        <div className="rounded-3xl border border-zinc-800 bg-gradient-to-tr from-zinc-900 to-zinc-800 p-4 sm:p-8 md:p-12">
+          <h2 className="text-2xl md:text-3xl font-semibold">Book a call</h2>
+          <p className="mt-3 text-zinc-300 max-w-2xl">
+            Pick a 30-minute time that works for you. We'll talk through the opportunity, the structure, and the next step.
+          </p>
+          <div className="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold text-center">Open booking page</a>
+            <a href={`mailto:${email}`} className="rounded-xl border border-zinc-700 hover:border-zinc-600 px-6 py-3 text-center">{email}</a>
+          </div>
+          <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-700 bg-white">
+            <iframe
+              src={bookingEmbedUrl}
+              title="Book a 30-minute call with Fabian"
+              className="block h-[680px] w-full sm:h-[760px]"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* CTA / CONTACT */}
       <section className="mx-auto max-w-6xl px-6 py-16 border-t border-zinc-900">
         <div className="rounded-3xl border border-zinc-800 bg-gradient-to-tr from-zinc-900 to-zinc-800 p-8 md:p-12">
           <h3 className="text-2xl md:text-3xl font-semibold">Let's explore a deal.</h3>
           <p className="mt-3 text-zinc-300 max-w-2xl">If you're ready to grow through acquisition, partnership, or smart capital, we'll help you structure, scale, and sustain that growth.</p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
-            <a href={fyxer} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold text-center">Book an intro</a>
+            <a href="#book" className="rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 px-6 py-3 font-semibold text-center">Book an intro</a>
             <a href={`mailto:${email}`} className="rounded-xl border border-zinc-700 hover:border-zinc-600 px-6 py-3 text-center">{email}</a>
           </div>
         </div>
@@ -137,14 +162,15 @@ export default function Home() {
             <div className="h-6 w-6 rounded-lg bg-gradient-to-tr from-amber-500 to-yellow-300" />
             <span>© {new Date().getFullYear()} YADA GROUP. All rights reserved.</span>
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
             <a href="#who" className="hover:text-zinc-200">Who we work with</a>
             <a href="#how" className="hover:text-zinc-200">Our approach</a>
             <a href="#why" className="hover:text-zinc-200">Why YADA</a>
+            <a href="#book" className="hover:text-zinc-200">Book a call</a>
+            <a href={`mailto:${email}`} className="hover:text-zinc-200">{email}</a>
           </div>
         </div>
       </footer>
     </div>
   );
 }
-

@@ -2,10 +2,11 @@
 
 ## Before You Deploy
 
-### 1. Update Your Fyxer Booking Link
-Open `app/page.tsx` and replace line 2:
+### 1. Confirm the Google Calendar booking links
+Open `app/page.tsx` and confirm:
 ```tsx
-const fyxer = "https://YOUR-FYXER-BOOKING-LINK";
+const bookingUrl = "https://calendar.app.google/5tWWpVXwdMNmFtL16";
+const email = "fabian@yadagroup.ca";
 ```
 
 ### 2. Add Your Google Analytics ID
